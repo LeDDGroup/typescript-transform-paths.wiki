@@ -1,4 +1,4 @@
-For typescript-transform-paths version 4+
+Since `typescript-transform-paths` version 4, no custom plugin is provided for nx integration. Please use the nx docs.
 
 ---
 
