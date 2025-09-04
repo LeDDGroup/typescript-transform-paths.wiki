@@ -1,5 +1,7 @@
 For typescript-transform-paths version 4+
 
+---
+
 See https://nx.dev/technologies/typescript/api/executors/tsc
 
 **Use with NX** — Add `typescript-transform-paths` to project config
